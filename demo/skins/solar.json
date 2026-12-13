@@ -1,0 +1,29 @@
+{
+  "schema_version": "2.0.0",
+  "component_id": "button.solar",
+  "component_type": "button",
+  "design_master": {"id":"solar","version":"1","approval_status":"test_only","source":"original_demo"},
+  "hit_size": [180,56],
+  "layers": [
+    {"id":"ring","kind":"shape","shape":"rounded_rect","corner_radius":23,"offsets":[-7,-7,7,7],"color":"#00000000","outline_color":"#5143ed","outline_width":3,"visible":false},
+    {"id":"depth","kind":"shape","shape":"rounded_rect","corner_radius":17,"offsets":[0,6,0,0],"color":"#d46238","outline_color":"#442638","outline_width":3},
+    {"id":"base","kind":"shape","shape":"rounded_rect","corner_radius":17,"offsets":[0,0,0,-6],"color":"#ffb13c","outline_color":"#442638","outline_width":3},
+    {"id":"rim","kind":"shape","shape":"rounded_rect","corner_radius":13,"offsets":[4,4,-4,-10],"color":"#00000000","outline_color":"#ffe591","outline_width":2},
+    {"id":"icon","kind":"icon","anchors":[0,0.5,0,0.5],"offsets":[18,-20,52,14],"resource":"res://demo/skins/bolt.svg","stretch":"keep"},
+    {"id":"text","kind":"text","offsets":[58,0,-19,-6],"text":"Launch","color":"#442638","font_size":20,"outline_width":1,"outline_color":"#442638","ellipsis":true},
+    {"id":"spark","kind":"decoration","resource":"res://demo/skins/glint.svg","anchors":[1,0,1,0],"offsets":[-10,-24,22,8],"pivot":[16,16],"z_index":2}
+  ],
+  "states": {
+    "normal": {},
+    "hover": {"base":{"color":"#ffcb5e"},"spark":{"scale":[1.18,1.18]}},
+    "focused": {"ring":{"visible":true}},
+    "pressed": {"base":{"color":"#ff942e"},"depth":{"opacity":0.62},"spark":{"scale":[0.8,0.8]}},
+    "disabled": {"base":{"color":"#d6dbde","outline_color":"#73838a"},"depth":{"color":"#abb9c0","outline_color":"#73838a"},"text":{"color":"#52616d"},"icon":{"opacity":0.42},"rim":{"opacity":0.35},"spark":{"visible":false}},
+    "locked": {"text":{"text":"Locked"}},
+    "loading": {"text":{"text":"Loading..."}}
+  },
+  "motions": {
+    "press": {"scale":[0.96,0.96], "offset":[0,3], "duration":0.055},
+    "release": {"scale":[1,1], "offset":[0,0], "duration":0.13}
+  }
+}
