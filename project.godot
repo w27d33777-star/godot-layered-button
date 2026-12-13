@@ -1,0 +1,20 @@
+config_version=5
+
+[application]
+
+config/name="Layered Button"
+config/version="0.1.0-rc.1"
+run/main_scene="res://demo/main.tscn"
+config/features=PackedStringArray("4.5", "GL Compatibility")
+
+[display]
+
+window/size/viewport_width=1000
+window/size/viewport_height=660
+window/stretch/mode="canvas_items"
+window/stretch/aspect="keep"
+
+[rendering]
+
+renderer/rendering_method="gl_compatibility"
+environment/defaults/default_clear_color=Color(0.956863, 0.956863, 0.937255, 1)
